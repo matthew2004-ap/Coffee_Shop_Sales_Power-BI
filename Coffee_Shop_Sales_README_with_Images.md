@@ -133,4 +133,4 @@ insights.
 
 **Matthew Adewale O.**\
 📍 Data \| Web \| AI\
-🔗 [LinkedIn Profile](#)
+🔗 [www.linkedin.com/in/matthew-adewale](#)
